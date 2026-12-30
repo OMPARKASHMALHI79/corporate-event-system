@@ -1,0 +1,173 @@
+
+:root {
+    --primary: #3457d5;
+    --dark: #14213d;
+    --light: #f5f7fc;
+    --text: #586174;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark);
+    background: #ffffff;
+}
+
+.brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    color: white;
+    background: var(--primary);
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.hero-section {
+    background: linear-gradient(120deg, #14213d, #263d72);
+    color: white;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.hero-label,
+.section-label {
+    color: #91aaff;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero-title {
+    font-size: clamp(40px, 6vw, 68px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.hero-title span,
+.section-title span {
+    color: #91aaff;
+}
+
+.hero-description {
+    color: #d2d9e9;
+    font-size: 18px;
+    max-width: 520px;
+    line-height: 1.8;
+}
+
+.hero-card {
+    background: white;
+    color: var(--dark);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+
+.hero-card-icon {
+    font-size: 55px;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.hero-card p {
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.hero-card-footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    color: #25865a;
+    font-size: 14px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+.section-title span {
+    display: block;
+    color: var(--primary);
+}
+
+.feature-card {
+    background: var(--light);
+    border-radius: 18px;
+    padding: 35px;
+    height: 100%;
+    transition: .25s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+}
+
+.feature-card i {
+    font-size: 38px;
+    color: var(--primary);
+}
+
+.feature-card h5 {
+    margin-top: 22px;
+    font-weight: 700;
+}
+
+.feature-card p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.cta-section {
+    background: var(--primary);
+    border-radius: 24px;
+    color: white;
+}
+
+.cta-section p {
+    color: #e1e7ff;
+    margin: 15px 0 25px;
+}
+
+.footer {
+    background: var(--light);
+}
+
+.footer-link {
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+    margin: 12px 0;
+}
+
+.footer-link:hover {
+    color: var(--primary);
+}
+
+@media(max-width: 768px) {
+    .hero-card {
+        padding: 25px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}

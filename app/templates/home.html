@@ -1,0 +1,137 @@
+
+{% extends "base.html" %}
+
+{% block title %}EventHub | Discover Amazing Events{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-75">
+
+            <div class="col-lg-7 py-5">
+
+                <span class="hero-label">
+                    YOUR EVENTS. YOUR EXPERIENCES.
+                </span>
+
+                <h1 class="hero-title mt-4">
+                    Discover Events.
+                    <span>Make Memories.</span>
+                </h1>
+
+                <p class="hero-description mt-4">
+                    Explore exciting events, connect with your
+                    community and be part of unforgettable experiences.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+
+                    <a href="/events"
+                       class="btn btn-primary btn-lg rounded-pill px-4">
+                        Explore Events
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                    <a href="/register"
+                       class="btn btn-outline-light btn-lg rounded-pill px-4">
+                        Join Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5 py-5">
+                <div class="hero-card">
+
+                    <div class="hero-card-icon">
+                        <i class="bi bi-calendar-event"></i>
+                    </div>
+
+                    <h3>Every Event Matters</h3>
+
+                    <p>
+                        Find opportunities to learn, network,
+                        celebrate and grow.
+                    </p>
+
+                    <div class="hero-card-footer">
+                        <i class="bi bi-check-circle-fill"></i>
+                        Your next experience starts here.
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="container py-5" id="about">
+
+    <div class="text-center mb-5">
+        <span class="section-label">WHY EVENTHUB</span>
+
+        <h2 class="section-title">
+            Everything You Need
+            <span>In One Place</span>
+        </h2>
+
+        <p class="text-secondary">
+            A simple platform for discovering and managing events.
+        </p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="feature-card">
+                <i class="bi bi-calendar2-week"></i>
+                <h5>Discover Events</h5>
+                <p>
+                    Explore interesting events and find
+                    experiences that match your interests.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-card">
+                <i class="bi bi-ticket-perforated"></i>
+                <h5>Easy Registration</h5>
+                <p>
+                    Register for events and manage
+                    your bookings conveniently.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-card">
+                <i class="bi bi-people"></i>
+                <h5>Connect & Grow</h5>
+                <p>
+                    Meet people, build connections and
+                    enjoy meaningful experiences.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container py-5 text-center">
+    <div class="cta-section p-5">
+        <h2>Ready for Your Next Experience?</h2>
+        <p>Join EventHub and discover what's happening.</p>
+
+        <a href="/register"
+           class="btn btn-light btn-lg rounded-pill px-4">
+            Create Your Account
+        </a>
+    </div>
+</section>
+
+{% endblock %}
